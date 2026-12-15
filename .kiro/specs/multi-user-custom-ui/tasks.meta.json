@@ -1,0 +1,347 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Create the `bot/` package and test harness": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427197711
+      },
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427253362
+      }
+    ],
+    "1.2 Implement `UserConfig` and `ScoringConfig` dataclasses with JSON (de)serialization in `models/user_config.py`": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427200404
+      },
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427248521
+      }
+    ],
+    "1.3 Write property test for scoring config JSON round-trip serialization": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427201449
+      }
+    ],
+    "2.1 Add multi-user tables to `database/database.py` `initialize_database()`": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427203665
+      },
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427250055
+      }
+    ],
+    "2.2 Write property test for jobs table URL uniqueness and persistence": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427205564
+      }
+    ],
+    "3.1 Implement `database/user_store.py` with full CRUD for users, config, seen jobs, allowlist, invite codes, and the bot update offset": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427208079
+      }
+    ],
+    "3.2 Write property tests for persistence round-trip": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427208601
+      }
+    ],
+    "4.1 Implement `matches_for_user(job, config)` in `filters/job_filter.py`": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427209518
+      }
+    ],
+    "4.2 Write property test for include keywords filter": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427211305
+      }
+    ],
+    "4.3 Write property test for exclude keywords filter": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427211629
+      }
+    ],
+    "4.4 Write property test for location filter with wildcard": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427211844
+      }
+    ],
+    "4.5 Write property test for experience filter with mode and wildcard": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427212941
+      }
+    ],
+    "5.1 Modify `ranking/scorer.py` to extract hardcoded weights and add per-user scoring": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427214263
+      }
+    ],
+    "5.2 Write property test for score computation": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427214673
+      }
+    ],
+    "6. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427216973
+      }
+    ],
+    "7.1 Modify `notifier/telegram_bot.py` to support multiple recipients and command retrieval": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427217326
+      },
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427251140
+      }
+    ],
+    "7.2 Write property test for notification routing and content": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427217823
+      }
+    ],
+    "8.1 Implement `database/migration.py` with `migrate_admin_if_absent()`": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427218190
+      }
+    ],
+    "8.2 Write property test for migration idempotence and seeding": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427218438
+      }
+    ],
+    "9.1 Implement `bot/command_handlers.py` dispatch, authorization helpers, and the `/register` handler": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427219107
+      }
+    ],
+    "9.2 Write property test for registration admission and idempotence": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427220608
+      }
+    ],
+    "9.3 Write property test for default config and admin flag on creation": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427221231
+      }
+    ],
+    "9.4 Implement admin management command handlers `/allow`, `/invite`, `/revoke`": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427221951
+      }
+    ],
+    "9.5 Write property test for admin allowlist command": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427222414
+      }
+    ],
+    "9.6 Write property test for invite code generation": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427223296
+      }
+    ],
+    "9.7 Write property test for invite revocation": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427224036
+      }
+    ],
+    "9.8 Write property test for admin command authorization": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427225043
+      }
+    ],
+    "9.9 Implement per-user configuration command handlers with CSV parsing, scoring validation, and edge-case handling": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427225385
+      }
+    ],
+    "9.10 Write property test for config list round-trip via viewconfig": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427226079
+      }
+    ],
+    "9.11 Write property test for experience filter mode set and reject": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427226291
+      }
+    ],
+    "9.12 Write property test for scoring set round-trip and schema rejection": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427226619
+      }
+    ],
+    "9.13 Write property test for unregistered config command rejection": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427227778
+      }
+    ],
+    "9.14 Write property test for unknown command help": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427228319
+      }
+    ],
+    "9.15 Write property test for malformed argument rejection": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427228819
+      }
+    ],
+    "10.1 Implement `bot/command_router.py` with `process_pending_commands()`": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427229809
+      }
+    ],
+    "10.2 Write property test for command acknowledgment": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427230146
+      }
+    ],
+    "10.3 Write property test for command retrieval failure isolation": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427230521
+      }
+    ],
+    "11.1 Implement `orchestrator/run_coordinator.py` with `run_scheduled_run()` and `_evaluate_user()`": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427232403
+      }
+    ],
+    "11.2 Write property test for send decision and dedup idempotence": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427232770
+      }
+    ],
+    "11.3 Write property test for send failure isolation": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427232989
+      }
+    ],
+    "11.4 Write property test for user independence": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427233193
+      }
+    ],
+    "11.5 Write property test for per-run message cap": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427233416
+      }
+    ],
+    "11.6 Write property test for command-before-monitor ordering": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427233776
+      }
+    ],
+    "11.7 Write integration test for a representative scheduled run end-to-end": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427235172
+      }
+    ],
+    "12.1 Modify `main.py` to invoke the run coordinator": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427235385
+      }
+    ],
+    "13. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "6ebe1d47-23a4-4e28-b907-4508160c1ac9",
+        "chatSessionId": "sess_1e466274-07a3-474e-bb5a-6d865b00e8c7",
+        "timestamp": 1795427235597
+      }
+    ]
+  }
+}

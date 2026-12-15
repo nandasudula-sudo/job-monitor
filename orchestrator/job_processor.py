@@ -2,7 +2,7 @@ from database.database import insert_job
 from database.database import job_exists
 from filters.job_filter import matches
 from logs.logger import logger
-from notifier.telegram_bot import send_message
+from notifier.telegram_bot import send_message, ADMIN_CHAT_ID
 from ranking.scorer import calculate_score
 
 
@@ -37,6 +37,7 @@ def process_job(job):
         f"Link: {job['url']}"
     )
 
-    send_message(message)
+    if ADMIN_CHAT_ID:
+        send_message(int(ADMIN_CHAT_ID), message)
 
     logger.info(f"Added: {job['title']}")
